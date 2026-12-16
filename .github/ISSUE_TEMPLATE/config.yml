@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Direct Investor & Sponsor Desk (Email)"
+    url: "mailto:contact@luxaecosystem.xyz"
+    about: "Reach LUXA Ecosystem SARL directly for investment, sponsorship, or licensed EMI/BaaS partnerships."
+  - name: "LUXA Bank Public Beta (Live Sandbox)"
+    url: "https://banking.luxaecosystem.xyz"
+    about: "Test virtual EUR IBANs, virtual VISA cards, Cosmos Hub exchange, and Onramper."
