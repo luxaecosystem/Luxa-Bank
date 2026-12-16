@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/logo-luxa-bank.png" alt="LUXA Bank" width="420">
+  <img src="images/logo-luxa-bank.png" alt="LUXA Bank" width="250">
 </p>
 
 <h1 align="center">LUXA Bank</h1>
