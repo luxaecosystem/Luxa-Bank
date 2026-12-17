@@ -63,7 +63,36 @@
 
 ## Product Showcase (Public Beta `v0.1.0-beta.1`)
 
-### 1. Unified Banking Dashboard
+### 1. Sovereign Identity (`Citizen ID`), Secret Key & Non-Custodial Connection
+
+Onboarding into **LUXA Bank** starts with a verified **LUXA Citizen ID** and **Personal Secret N° (Auth Key)** — generated directly inside the **LUXA Citizen Portal** ([citizen.luxaecosystem.xyz](https://citizen.luxaecosystem.xyz)) or the **LUXA Galaxy** Telegram Mini App ([@LuxaEcosystemBot](https://t.me/LuxaEcosystemBot)):
+
+1. **Mint Your Citizen ID Card:** Open **LUXA Galaxy** or **Citizen Portal** to issue your unique **Citizen N°** (e.g. `100002`), link your `luxa1...` Spider Vault address 1:1, and generate your **Personal Secret N°** (`XXXX-XXXX-XX`) for banking Sign Up & new-device 2FA.
+2. **Earn Citizen Points → `LUXA` Balance:** Inside **LUXA Galaxy** and **Citizen Portal**, citizens complete ecosystem quests, social missions, and daily mining to accumulate **Citizen Points (XP)** that convert directly into **`LUXA`** balance on `luxa-1`.
+3. **Register & Sign In to LUXA Bank:** Enter your **LUXA Citizen ID** and **Personal Secret N°** on the LUXA Bank Sign Up / Sign In screen to unlock your unified banking workspace.
+
+<p align="center">
+  <img src="images/citizen-id-onboarding.png" alt="LUXA Bank Sign Up & Sign In with Citizen ID and Personal Secret N°, Citizen Portal Identity Card, and LUXA Galaxy Mini App" width="900">
+</p>
+
+<p align="center">
+  <img src="images/citizen-portal.png" alt="Citizen Portal with wallet balance, mining, and season rewards" width="850">
+</p>
+
+<p align="center">
+  <img src="images/citizen-id.png" alt="LUXA Citizen ID card and the three verification steps" width="850">
+</p>
+
+Users connect seamlessly via **Spider Vault**, **Keplr**, or **Ledger (USB / Bluetooth)** across **LUXA Network (`luxa-1`)**, **Cosmos Hub**, **Osmosis**, **Celestia**, and **Noble**:
+
+<p align="center">
+  <img src="images/connect-wallet.png" alt="Choose Spider Vault, Keplr, or Ledger" width="420">
+  <img src="images/connect-network.png" alt="Search and select a network" width="420">
+</p>
+
+---
+
+### 2. Unified Banking Dashboard
 
 The home cockpit aggregates recent transactions, active card controls, account liquidity, and monthly spend tracking in a single responsive workspace.
 
@@ -73,7 +102,7 @@ The home cockpit aggregates recent transactions, active card controls, account l
 
 ---
 
-### 2. European SEPA IBAN Accounts
+### 3. European SEPA IBAN Accounts
 
 Verified citizens hold virtual EUR IBAN accounts across supported jurisdictions (Germany, France, the Netherlands, and Ireland) with attached card balances.
 
@@ -85,7 +114,7 @@ Live production accounts are planned with full **KYC/AML** onboarding and regula
 
 ---
 
-### 3. Tiered Virtual VISA Cards & Controls
+### 4. Tiered Virtual VISA Cards & Controls
 
 LUXA Bank introduces three official card tiers (**Blue**, **Silver**, **Gold**) powered directly by the user's connected IBAN balance (with a 1% card unload fee shown in-app):
 
@@ -113,7 +142,7 @@ Card provisioning enforces the structured banking sequence: fund IBAN → load c
 
 ---
 
-### 4. Instant Peer Transfers & Paperless Statements
+### 5. Instant Peer Transfers & Paperless Statements
 
 Verified citizens send funds to each other seamlessly by **LUXA email**, **Citizen number**, or **card ID**:
 
@@ -129,7 +158,7 @@ Monthly account activity is available as paperless electronic statements exporta
 
 ---
 
-### 5. Live Cosmos Hub Telemetry & Testnet Settlement
+### 6. Live Cosmos Hub Telemetry & Testnet Settlement
 
 LUXA Bank integrates live chain telemetry (`ATOM` price, block height, bonded staking ratio, inflation, and recent block stream) alongside a `0.5%`-fee testnet ATOM-to-IBAN exchange flow requiring wallet signature:
 
@@ -143,33 +172,12 @@ LUXA Bank integrates live chain telemetry (`ATOM` price, block height, bonded st
 
 ---
 
-### 6. Built-In Fiat On/Off-Ramp (`Onramper`)
+### 7. Built-In Fiat On/Off-Ramp (`Onramper`)
 
 Direct crypto purchase and off-ramp access inside the banking interface supporting **EUR / USD** and **BTC, ETH, USDC, ATOM** via Card, Apple Pay, and SEPA:
 
 <p align="center">
   <img src="images/buy-sell-crypto.png" alt="Onramper buy widget inside LUXA Bank" width="850">
-</p>
-
----
-
-### 7. Sovereign Identity (`Citizen ID`) & Non-Custodial Connection
-
-Identity is anchored to the **LUXA Citizen Portal** (`citizen.luxaecosystem.xyz`), cryptographically linking the user's `luxa1...` address, Telegram Citizen ID, QR pass, personal banking secret, and new-device two-factor protection:
-
-<p align="center">
-  <img src="images/citizen-portal.png" alt="Citizen Portal with wallet balance, mining, and season rewards" width="850">
-</p>
-
-<p align="center">
-  <img src="images/citizen-id.png" alt="LUXA Citizen ID card and the three verification steps" width="850">
-</p>
-
-Users connect seamlessly via **Spider Vault**, **Keplr**, or **Ledger (USB / Bluetooth)** across **LUXA Network (`luxa-1`)**, **Cosmos Hub**, **Osmosis**, **Celestia**, and **Noble**:
-
-<p align="center">
-  <img src="images/connect-wallet.png" alt="Choose Spider Vault, Keplr, or Ledger" width="420">
-  <img src="images/connect-network.png" alt="Search and select a network" width="420">
 </p>
 
 ---
