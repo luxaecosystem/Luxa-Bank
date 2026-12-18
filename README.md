@@ -211,7 +211,7 @@ We are building **LUXA Ecosystem** as a long-term sovereign financial & Layer-1 
 - **X (Twitter):** [@luxaecosystem](https://x.com/luxaecosystem)
 - **Telegram Community:** [t.me/LuxaTokenCommunity](https://t.me/LuxaTokenCommunity) · **Bot:** [@LuxaEcosystemBot](https://t.me/LuxaEcosystemBot)
 - **GitHub Organization:** [github.com/luxaecosystem](https://github.com/luxaecosystem)
-- ![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25397446.svg)]
+- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25397446.svg)](https://doi.org/10.5281/zenodo.25397446)
 ---
 
 <p align="center">
